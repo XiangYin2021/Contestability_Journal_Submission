@@ -1,0 +1,305 @@
+[t]
+phone[+3], work[+2]##
+at&t customer service[-2]##
+signal quality[+3]##
+speaker phone[+2],radio[+2],infrared[+2]##
+speaker phone[+2]##
+infrared[+2]##
+[t]
+sprint[-2]##
+sprint plan[-2],sprint customer service[-3]##
+size[+1][u], sturdy[+2]##
+game[+2],pim[+2],radio[+2]##
+reception[-2]##
+sound volume[+1], ear[-2]##
+ringtone[+1],background[+1],screensaver[+1],memory[-2]##
+color[-2]##
+backlight[-1]##
+button[-1]##
+menu options[-1]##
+volume[-2]##
+volume[-2]##
+battery life[+3]##
+phone[+2]##
+t-mobile reception[-3]##
+t-zone[-3]##
+customer service[-2]##
+t-zone[-2]##
+t-mobile[-2]##
+customer rep[+2]##
+csr[+1]##
+call[-2]##
+sprint[+1]##
+[t]
+phone performance[+3]##
+nokia[+3]##
+[t]
+feature[+2]##
+speakerphone[+2]##
+radio[+2]##
+[t]
+battery[+2]##
+volume[-2]##
+ring[-1]##
+tone[-2]##
+vibration[-1]##
+phone[+2]##
+battery life[+2],size[+2],volume[-1][u]##
+look[-1][u]##
+[t]
+color screen[+2]##
+size[+1][u]##
+radio[+2], radio[-1]##
+t-mobile[+2]##
+game[-2][p]##
+voice dialing[-2]##
+phone[+2],warranty[-2]##
+phone[-2]##
+[t]
+message[-2]##
+sound quality[+2], fm[+1], earpiece[+1]##
+size[-2][u], operate[-2][u], button[-2]##
+key[-2]##
+[t]
+speakerphone[+3], reception[+2]##
+camera[-1]##
+phone[+2]##
+[t]
+phone[+3]##
+speakerphone[+3],radio[+3]##
+speakerphone[+3]##
+speakerphone[+3][p]##
+volume[+1]##
+speakerphone[+1][u]##
+speakerphone[+3][u]##
+speakerphone[-1]##
+radio[+2]##
+radio[+2]##
+phone[+2]##
+t-mobile[-1]##
+reception[+3]##
+phone[+2]##
+phone[+2]##
+size[+2],weight[+2]##
+size[+2]##
+battery life[+3]##
+battery[+2]##
+battery[+2]##
+phone[+2]##
+bluetooth[-1],high speed internet[-1]##
+phone[+3]##
+phone[+3]##
+[t]
+size[+3]##
+ringing tone[+3],radio[+2]##
+speakerphone[+2]##
+web[+2]##
+ring tone[-2]##
+screen[-2]##
+game[-2]##
+[t]
+phone[+2],size[+2]##
+button[-2]##
+[t]
+wireless telephone[+2]##
+reception[+3],sound quality[+3]##
+size[+2],weight[+2]##
+size[+2][u]##
+layout[-1]##
+key[-1]##
+screen[+2]##
+picture[+2]##
+user interface[-1]##
+menu option[-1]##
+vibrate setting[-2]##
+vibrate setting[-2][p]##
+ringer[+1]##
+voice dialing[-1],headset jack[-1]##
+weight[+1], design[+1]##
+construction[+2]##
+keypad[+1]##
+reception[+3]##
+sound quality[+2]##
+screen[+1]##
+speakerphone[+1]##
+battery life[+2]##
+user interface[-1]##
+voice dialing[-1]##
+picture[-1], ringtone[-1]##
+headset jack[-1]##
+[t]
+[t]
+phone[+3]##
+speakerphone[+2]##
+quality[+3],durability[+3]##
+key lock[+2]##
+weight[+2]##
+screen[+1], ring tone[+1]##
+fm radio[+2]##
+[t]
+nokia[+3]##
+phone[+3]##
+feature[+2]##
+weight[+1],phone[+2]##
+phone[+2], menu[+2]##
+radio[+1]##
+speakerphone[+2]##
+wallpaper[+1],tune[+2]##
+camera[-1]##
+phone[+2]##
+[t]
+size[+1]##
+size[+2][u]##
+color screen[+2]##
+calendar[+1]##
+key[+1]##
+menu[+3]##
+battery life[+3]##
+volume key[-2]##
+pc cable[-2]##
+[t]
+sound quality[+2]##
+loud phone[+2]##
+size[+2][u]##
+radio[-2]##
+application[-2]##
+software[-1]##
+phone[+1]##
+[t]
+phone[+3]##
+[t]
+phone[+3]##
+battery life[+2][u],reception[+2], application[+2]##
+pc suite[+2]##
+sound quality[+2]##
+[t]
+phone[+3]##
+size[+1][u],game[+1],ringtone[+1]##
+[t]
+phone[+3]##
+radio[+3]##
+radio[+3]##
+speaker[+2]##
+[t]
+phone[+2],gsm[-1]##
+phone[+2]##
+[t]
+[t]
+phone[+2],screen[+2],ergonomics[+2],size[+1][u]##
+size[+2]##
+volume[-2][u]##
+[t]
+nokia[+2]##
+volume[+2][u]##
+reception[+2][u]##
+size[+1][u],weight[+1],design[+3]##
+battery life[+3]##
+color screen[+1],ringtone[+1]##
+phone[+2]##
+phone[+3][p]##
+[t]
+sound[-2],volume[-2]##
+[t]
+phone[+2], feature[+2]##
+weight[+2][u],battery life[+2]##
+speakerphone[+2]##
+speakerphone[+2][p]##
+headset[+3]##
+radio[+2]##
+pc sync[+2]##
+tone[+1],wallpaper[+1],application[+1]##
+message[+1],picture sharing[+1]##
+mms[+2]##
+phone[+2]##
+[t]
+size[+2],feature[+2]##
+use[+1]##
+phone book[+2],speakerphone[+2]##
+radio[+2]##
+voice dialing[-2]##
+key[-2]##
+battery life[+1]##
+volume control[-3]##
+headphone jack[-1]##
+phone[+2]##
+phone[+2][u]##
+[t]
+screen[-2]##
+battery life[+2],radio[+2],signal[+2],speakerphone[+2],application[+1]##
+phone[+3]##
+feature[+3]##
+[t]
+size[+1],speakerphone[+1],plan[+1]##
+phone[+2]##
+phone[+2]##
+[t]
+phone[+3], look[+2]##
+default ringtone[-3]##
+phone[+2]##
+t-mobile[+2]##
+phone[+2],use[+1],network[+2]##
+[t]
+phone[+2]##
+phone[+2]##
+service[+1],ringtone[+2]##
+phone[+3]##
+phone[+2]##
+feature[+2]##
+speakerphone[+2]##
+sound quality[+2]##
+earpiece[+3]##
+phone[+2]##
+[t]
+size[+2][u], look{+1]##
+radio[+3]##
+design[+2]##
+weight[+2][u]##
+battery[+2]##
+phone[+2]##
+[t]
+internet[-1]##
+browsing[+1]##
+[t]
+[t]
+game[-2]##
+battery life[+2]##
+voice dialing[+1]##
+screen[+2],sound[+2]##
+phone[+2]##
+voice quality[+3],reception[+2]##
+screen[+2],command[+2]##
+button[-2]##
+key[-2]##
+phone[+2]##
+t-mobile[-2]##
+t-mobile[-2]##
+[t]
+phone[+2]##
+size[+2]##
+earpiece[+2]##
+voice dialing[-2]##
+screen[+2]##
+resolution[+2], color[+2]##
+ringtone[+3]##
+ring[+1]##
+phone[+2]##
+gprs[-1],t-zone[+2]##
+t-zone[-2]##
+t-mobile service[+2][u]##
+rate plan[+3]##
+phone[+2]##
+[t]
+phone[+2]##
+menu[+2], feature[+2]##
+menu[-2]##
+internet[-2]##
+[t]
+phone[+2], feature[+2]##
+design[+2],screen[+2]##
+weight[+2],signal[+2]##
+sound quality[-2]##
+voice[-2]##
+phone[+2]##
+[t]
+sound quality[+3][u]##
+phone[+3]##

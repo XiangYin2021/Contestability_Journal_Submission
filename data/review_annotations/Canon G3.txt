@@ -1,0 +1,284 @@
+[t]
+canon powershot g3[+3]##
+use[+2]##
+picture[+2]##
+picture quality[+1]##
+picture quality[+1]##
+camera[+2], use[+2], feature[+1]##
+picture quality[+3], use[+1], option[+1]##
+[t]
+camera[+2]##
+picture[+2]##
+use[+1]##
+dial[-1]##
+viewfinder[-2]##
+camera[+2][p]##
+[t]
+camera[+3]##
+speed[+2],picture quality[+2],function[+2]##
+auto setting[+2]##
+camera[+3]##
+[t]
+canon g3[+3]##
+photo quality[+2]##
+feature[+2]##
+viewfinder[-1]##
+camera[+2]##
+[t]
+camera[+2]##
+photo quality[+3]##
+darn diopter adjustment dial[-1]##
+[t]
+exposure control[+2],auto setting[+2]##
+metering option[+2]##
+spot metering[+1]##
+4mp[+1]##
+zoom[+1]##
+focus[+2]##
+focus[+2]##
+size[-2][u],weight[-2][u]##
+design[-2][u]##
+viewfinder[-2]##
+[t]
+feature[+2], ##
+lcd[+2]##
+optical zoom[+2],digital zoom[+1]##
+picture[+3]##
+picture[+3]##
+software[+2]##
+lens cap[-1],viewfinder[-1]##
+menu[+1],button[+1]##
+camera[+3]##
+[t]
+camera[+3]##
+control[+2]##
+auto setting[+2]##
+photo quality[+3]##
+use[+2][u]##
+zoom[+2],lense[+2]##
+[t]
+camera[+3]##
+picture[+3], control[+2], battery[+2], software[+2]##
+photo quality[+2], auto mode[+2]##
+[t]
+canera[+2]##
+print[+2]##
+battery[+1]##
+[t]
+camera[+2]##
+control[+2],auto mode[+2]##
+control[+2]##
+photo[+3]##
+control[+2]##
+dial[+1]##
+manual mode[+2]##
+feel[+2],weight[+2]##
+feel[+2]##
+camera[+2][p]##
+camera[+3][u]##
+[t]
+camera[+3]##
+camera[+2][u]##
+picture[+2], auto mode[+2]##
+four megapixel[+1]##
+product[+3][u]##
+camera[+3][p]##
+[t]
+feature[+2]##
+photo[+2]##
+night mode[+2]##
+use[+1][u]##
+viewfinder[-1]##
+camera[+3]##
+[t]
+[t]
+picture quality[+3]##
+lens cover[-2]##
+zooming lever[-2]##
+[t]
+camera[+2]##
+picture[+2]##
+color[+2],picture[+2],white balance[+2]##
+optical zoom[+1]##
+[t]
+picture[-3][u]##
+price[-3][u]##
+camera[-2][u]##
+camera[-3]##
+grain[-3]##
+flash photo[-3],noise[-2]##
+photo[+3]##
+camera[+1]##
+camera[+3][p]##
+[t]
+g3[+1]##
+lag time[-2],flash[-2]##
+depth[+1]##
+flash[-2]##
+external flash hot shoe[+1]##
+flash[+2]##
+software[-2]##
+software[-2]##
+g3[+3]##
+color[+3]##
+g3[+3],software[-2]##
+software[-2]##
+image[+3]##
+raw image[+3]##
+[t]
+camera[+2][p]##
+camera[+3]##
+battery life[+1]##
+manual function[+2],picture quality[+3]##
+viewfinder[-1],lcd[+2],camera[+3]##
+[t]
+service[+3]##
+photo[+3]##
+photo[+3]##
+automode[+2],manual mode[+2]##
+viewfinder[-2]##
+camera[+3]##
+[t]
+canon[+3]##
+raw format[+2]##
+battery life[+1]##
+software[+2]##
+shape[+1]##
+light auto correction[+2]##
+picture[+2]##
+white offset[+2]##
+g3[+3]##
+camera[+3][p]##
+[t]
+low light focus[-2]##
+picture[-3]##
+[t]
+photo[+3], use[+3], software[+2]##
+[t]
+camera[+2]##
+photo[+3]##
+camera[+2]##
+feature[+1]##
+[t]
+unresponsiveness[-2]##
+delay[-1][u]##
+delay[-2][u]##
+focus[-2], shoot[-2]##
+g3[-2]##
+[t]
+camera[+3]##
+picture quality[+2]##
+picture quality[+2][p]##
+[t]
+4mp camera[+2]##
+picture[+2]##
+control[+2],menu[+2]##
+lens cap[-2]##
+body[-2]##
+casing[-2]##
+[t]
+performance[+3][p]##
+camera[+3]##
+battery life[+3]##
+[t]
+camera[+2]##
+camera[+2]##
+menu[+2]##
+battery[+2]##
+optical zoom[+3],viewfinder[+1]##
+viewfinder[-2]##
+camera[+3]##
+[t]
+camera[+3]##
+look[+3]##
+finish[+3]##
+[t]
+camera[+2][p]##
+viewfinder[-2]##
+tiff format[-2]##
+lag[-2]##
+import[+2]##
+camera[+2]##
+manual[+2]##
+camera[+2][p]##
+[t]
+camera[+3]##
+stitch picture[+2]##
+[t]
+picture[+2]##
+camera[+2]##
+[t]
+camera[+3]##
+design[+2], feature[+2],use[+1][u],battery[+2]##
+display[+2]##
+compactflash[-2]##
+noise[+2]##
+[t]
+camera[+2]##
+camera[+2]##
+[t]
+use[+1][u],design[+1][u]##
+use[+3],control[+2]##
+feature[+2]##
+auto mode[+1]##
+memory card[-2]##
+made[-2]##
+lens[-1]##
+size[-1][u]##
+lever[-1]##
+flash[-1]##
+strap[-2]##
+camera[+2]##
+option[+1}, control[+1]##
+learning[+1]##
+image quality[+3]##
+function[+1]##
+[t]
+camera[+2]##
+macro[+2], auto mode[+2]##
+[t]
+camera[+2]##
+4mp resolution[+1]##
+distortion[-1][u]##
+shot[+2]##
+picture[+3],learning curve[+1]##
+picture quality[+2]##
+[t]
+camera[+2]##
+picture[+2],feel[+1][u]##
+viewfinder[-2]##
+[t]
+[t]
+design[-3]##
+viewfinder[-2]##
+camera[+2]##
+camera[+2]##
+[t]
+camera[+3][u]##
+lens[+2],optical zoom[+1]##
+lcd[+2]##
+remote[+2]##
+hot shoe flash[+1]##
+battery[+2]##
+battery charging system[+1]##
+manual[+1]##
+highlight[-1]##
+no-off button[-2]##
+body[-2]##
+download[+1]##
+camera[+3]##
+camera[+3],use[+1],photo[+3]##
+[t]
+g3[+2]##
+camera[+3]##
+[t]
+optic[+2]##
+digital camera[+3]##
+battery life[+2]##
+look[-2]##
+camera[+3]##
+[t]
+camera[+3]##
+quality[+2],lens[+2]##
+feel[+2]##
+weight[-1],camera[+2]##

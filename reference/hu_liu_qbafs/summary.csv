@@ -1,0 +1,6 @@
+product,reviews,raw_features,arguments,relations,supports,attacks,zero_mean_features_omitted,low_frequency_features_omitted,weighted_aggregate,qe_topic_strength,json,csv
+Apex AD2600 Progressive-scan DVD player,99,116,40,39,18,21,2,75,-0.2924111105799183,0.46061542044046466,apex_ad2600_progressive_scan_dvd_player.ewqbaf.json,apex_ad2600_progressive_scan_dvd_player_features.csv
+Canon G3,45,105,33,32,25,7,3,70,1.7201795735129068,0.873706047898108,canon_g3.ewqbaf.json,canon_g3_features.csv
+Creative Labs Nomad Jukebox Zen Xtra 40GB,95,188,66,65,41,24,5,118,1.2193071007431988,0.7989311021297651,creative_labs_nomad_jukebox_zen_xtra_40gb.ewqbaf.json,creative_labs_nomad_jukebox_zen_xtra_40gb_features.csv
+Nikon coolpix 4300,34,75,28,27,22,5,0,48,2.296466884219015,0.9203029781151375,nikon_coolpix_4300.ewqbaf.json,nikon_coolpix_4300_features.csv
+Nokia 6610,40,111,35,34,22,12,3,74,1.9847886839921154,0.8987728458876671,nokia_6610.ewqbaf.json,nokia_6610_features.csv

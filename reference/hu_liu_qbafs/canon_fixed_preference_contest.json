@@ -1,0 +1,279 @@
+{
+  "product": "Canon G3",
+  "semantics": "quadratic energy",
+  "scope": "edge",
+  "optimizer": "Adam",
+  "learning_rate": 0.02,
+  "desired_strength": 0.49,
+  "delta": 0.01,
+  "fixed_preferences": {
+    "battery": 0.0,
+    "picture": 1.0
+  },
+  "initial_strength_after_user_fix": 0.8808989567633092,
+  "success": true,
+  "final_strength": 0.4899999723024563,
+  "iterations": 247,
+  "termination": "solved",
+  "l1_distance_from_user_fixed_start": 16.81340596393431,
+  "l2_distance_from_user_fixed_start": 3.1611126914474514,
+  "fixed_values_preserved": true,
+  "changed_edges": [
+    {
+      "argument": "camera",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.7619047619047619,
+      "final_weight": 0.07101835192297756,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908864099817843
+    },
+    {
+      "argument": "photo",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.9583333333333334,
+      "final_weight": 0.2674476808384255,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908856524949079
+    },
+    {
+      "argument": "picture quality",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.7037037037037037,
+      "final_weight": 0.012818209018344863,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908854946853589
+    },
+    {
+      "argument": "design",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.16666666666666666,
+      "final_weight": 0.8575516090191927,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908849423525261
+    },
+    {
+      "argument": "photo quality",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.8333333333333334,
+      "final_weight": 0.14244839098080775,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908849423525256
+    },
+    {
+      "argument": "weight",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.1111111111111111,
+      "final_weight": 0.8019955011317191,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908843900206081
+    },
+    {
+      "argument": "color",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.8333333333333334,
+      "final_weight": 0.1424500479738133,
+      "fixed_by_user": false,
+      "absolute_change": 0.69088328535952
+    },
+    {
+      "argument": "flash",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.25,
+      "final_weight": 0.9408832853595199,
+      "fixed_by_user": false,
+      "absolute_change": 0.6908832853595199
+    },
+    {
+      "argument": "auto setting",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.6666666666666666,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.6666666666666666
+    },
+    {
+      "argument": "lcd",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.6666666666666666,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.6666666666666666
+    },
+    {
+      "argument": "manual mode",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.6666666666666666,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.6666666666666666
+    },
+    {
+      "argument": "control",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.625,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.625
+    },
+    {
+      "argument": "auto mode",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.6,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.6
+    },
+    {
+      "argument": "battery life",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5833333333333334,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5833333333333334
+    },
+    {
+      "argument": "feel",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5833333333333334,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5833333333333334
+    },
+    {
+      "argument": "optical zoom",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5833333333333334,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5833333333333334
+    },
+    {
+      "argument": "feature",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5714285714285714,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5714285714285714
+    },
+    {
+      "argument": "g3",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5555555555555556,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5555555555555556
+    },
+    {
+      "argument": "menu",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5555555555555556,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5555555555555556
+    },
+    {
+      "argument": "use",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5454545454545455,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5454545454545455
+    },
+    {
+      "argument": "viewfinder",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.47222222222222227,
+      "final_weight": 1.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5277777777777777
+    },
+    {
+      "argument": "function",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5
+    },
+    {
+      "argument": "lens cap",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.5,
+      "final_weight": 1.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5
+    },
+    {
+      "argument": "manual",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5
+    },
+    {
+      "argument": "size",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.5,
+      "final_weight": 1.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5
+    },
+    {
+      "argument": "zoom",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.5,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.5
+    },
+    {
+      "argument": "body",
+      "relation": "attack",
+      "initial_weight_after_user_fix": 0.6666666666666666,
+      "final_weight": 1.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.33333333333333337
+    },
+    {
+      "argument": "lens",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.3333333333333333,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.3333333333333333
+    },
+    {
+      "argument": "focus",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.2222222222222222,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.2222222222222222
+    },
+    {
+      "argument": "look",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.16666666666666666,
+      "final_weight": 0.0,
+      "fixed_by_user": false,
+      "absolute_change": 0.16666666666666666
+    },
+    {
+      "argument": "battery",
+      "relation": "support",
+      "initial_weight_after_user_fix": 0.0,
+      "final_weight": 0.0,
+      "fixed_by_user": true,
+      "absolute_change": 0.0
+    },
+    {
+      "argument": "picture",
+      "relation": "support",
+      "initial_weight_after_user_fix": 1.0,
+      "final_weight": 1.0,
+      "fixed_by_user": true,
+      "absolute_change": 0.0
+    }
+  ]
+}

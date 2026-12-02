@@ -1,0 +1,815 @@
+[t]
+affordability[+3]##
+bang-for-the-buck[+3][u]##
+size[+2],weight[+2],navigational system[+2], sound[+3]##
+screen[+3]##
+[t]
+deal[+3]##
+wma file[+2]##
+software[+2]##
+software[+2]##
+battery life[+2]##
+accessory[-1]##
+remote[-2]##
+interface[+2]##
+player[+3][p]##
+[t]
+player[+3][p]##
+software[+2]##
+price[+2]##
+headphone[-3]##
+[t]
+sound[+2]##
+navigation[-1]##
+weight[+2]##
+battery[+2],leather case[+2]##
+software[+2]##
+looking[+2]##
+[t]
+player[+3][p]##
+battery life[+2],price[+2]##
+sound[+3], headphone[-2]##
+control[+2]##
+scroll wheel[+2]##
+size[-1]##
+screen[-1]##
+firewire[-1]##
+leather pouch[+3]##
+battery[+2],construction[+2],size[+2],weight[+2]##
+size[+1][u],sound[+2],price[+2]##
+battery[+2]##
+[t]
+player[+], price[+3]##
+player[+3]##
+menu[+2]##
+screen[+2]##
+player[+3],use[+3], software[+2],sound[+3]##
+[t]
+program[+3]##
+installation[+2]##
+menu[+3]##
+scroll wheel[-1]##
+control[+3]##
+play option[+1]##
+playlist[-1]##
+price[+2][u]##
+earbud[+1]##
+earbud[+2][p]##
+deal[+2]##
+[t]
+software[-2]##
+software[-2]##
+player[-2]##
+face plate[-1]##
+file transfer[-1]##
+scroll[-1]##
+scroll[-1]##
+scroll[-1]##
+sound[+2]##
+audio[+2]##
+player[-3]##
+setup[-3],interface[-3]##
+player[-2]##
+player[-2]##
+[t]
+price[+2]##
+scroll[-1]##
+this thing[+3]##
+[t]
+battery[+2]##
+battery[+2]##
+earphone[-1],software[-1]##
+screen[+2],switch[-2]##
+[t]
+nomad[+3]##
+price[+3]##
+software[+3]##
+case[+2]##
+headphone[-1], sound[+3]##
+deal[+3], mp3 player[+3]##
+player[+3][u]##
+[t]
+set up[+3]##
+nomad explorer[+2]##
+player[+3][p],look[+2][u]##
+design[+3][u]##
+leather case[+2]##
+button[+2]##
+sound quality[+2]##
+sound option[+1]##
+navigation[+3]##
+navigation[+2]##
+screen saver[+2]##
+file limit[+2]##
+playlist[+2]##
+storage[+2][u]##
+player[+2][u]##
+player[+3]##
+[t]
+installation[-3]##
+manual[-3]##
+[t]
+player[+2]##
+file transfer[+2][u]##
+sorting[+2]##
+storage[+3][u]##
+player[+2][p]##
+sound[+3],earphone[-3]##
+battery[+2]##
+screen[+3]##
+player[+3]##
+[t]
+zen[+3]##
+[t]
+transfer[-2]##
+transfer[-2]##
+scroll wheel[-2]##
+size[-1]##
+software[-1]##
+sound quality[+1]##
+[t]
+player[+3]##
+player[-1][p]##
+player[+3]##
+software[+2]##
+player[+3]##
+[t]
+size[-2][u],weight[-2][u],look[-1],folder structure[-1]##
+price[+2][u]##
+interface[+2]##
+folder structure[-2]##
+chinese name[-2]##
+transfer[+2]##
+[t]
+xtra[+3][u]##
+storage[+2][u]##
+interface[+3][p],software[+3][p]##
+transfer[+2]##
+case[+2]##
+case[+2][p]##
+sound quality[+2],look[+3],screen[+2], battery[+3]##
+option[+2]##
+button[-1]##
+button[-1]##
+button[+1]##
+support[+2]##
+size[-1]##
+size[+1][u],weight[+1]##
+product[+2][u],price[+3]##
+[t]
+id3 tag[-3]##
+id3 tag[-3]##
+[t]
+player[+3][u]##
+setup[2], transfer[+2]##
+transfer[-1][u]##
+explorer[-1]##
+player[-1]##
+player[+1]##
+screen[+2]##
+eax mode[+2]##
+jog dial[-2]##
+mp3 player[+3]##
+[t]
+nomad[+3]##
+installation[-1]##
+software[+3]##
+playlist[+2]##
+mediasource[+2]##
+playback quality[+3]##
+sound[+3][u]##
+sound quality[+3]##
+nomad[+2]##
+finding[+2]##
+screen[+2]##
+use[+3], playback quality[+3],price[+2]##
+[t]
+player[+2][p]##
+size[+1]##
+sound quality[+2]##
+eax[+1]##
+player[-1]##
+control[-2]##
+fly wheel[-3]##
+button[-2]##
+software[-2]##
+price[+2]##
+sound[+3]##
+screen[+2]##
+[t]
+play[-3]##
+play[-3]##
+software[-3]##
+[t]
+player[+2][p]##
+player[+3][p]##
+[t]
+player[-2][p]##
+[t]
+software[+1]##
+software[-1]##
+software[-2]##
+rename[-2]##
+transfer[+3]##
+sound[+2]##
+earbud[+2]##
+storage[+3]##
+warranty[-3][p]##
+scroll wheel[-3]##
+scroll wheel[-3][p]##
+interface[-2]##
+interface[-2][p]##
+case[-3]##
+case[-3][p]##
+control[-2]##
+player[+2][p]##
+lock up[-2]##
+firmware[-2]##
+warranty[-3]##
+[t]
+player[+3]##
+size[-1],weight[-1]##
+scroll[-2]##
+sound quality[+3]##
+software[+3]##
+software[+2]##
+player[+2][p]##
+[t]
+player[+3]##
+[t]
+unit[+2]##
+player[-2][p]##
+price[+2]##
+storage[+2]##
+battery[+2]##
+construction[-2][u]##
+scroll[-2]##
+case[-2]##
+player[+2][p]##
+storage[+2]##
+price[+2]##
+price[+2],battery[+2]##
+itunes[-2]##
+scroll[-2]##
+software[+2]##
+software[+2][p]##
+software[+2][p]##
+software[+2]##
+sound[+1]##
+sound[-1]##
+sound[-2]##
+[t]
+this thing[+3]##
+[t]
+storage[+2]##
+price[+3],feature[+3]##
+navigation[-2]##
+navigation[-2]##
+software[-2]##
+nomad explorer[-2]##
+[t]
+software[-3]##
+[t]
+zen[+3]##
+battery life[+2],online music service[+2],pc compatibility[+2]##
+[t]
+player[+3]##
+sound[+2],battery life[+2],price[+2][u]##
+style[+1],size[+1][u],control[+1]##
+player[+2][p]##
+[t]
+player[-3][p]##
+construction[-3][u]##
+screen[-3]##
+scroll[-2]##
+software[-3]##
+case[-2]##
+look[-2]##
+[t]
+software[-3]##
+customer support website[-3]##
+software[-2]##
+[t]
+player[+3]##
+play[-1]##
+scroll[-2]##
+player[+3]##
+screen[+2]##
+volume range[+2]##
+player[+3]##
+[t]
+this item[+3][p]##
+price[+2]##
+value[+3]##
+sound quality[+2]##
+use[+1][u]##
+uploading[+2]##
+software[+2]##
+player[+2][p],button[+2]##
+scroll[+1]##
+screen[+2]##
+feature[+1]##
+battery[+2]##
+battery life[+2]##
+equipment[+1]##
+case[-1]##
+headphone[+1]##
+player[+3]##
+[t]
+player[+3],software[-2]##
+player[+3]##
+software[-2]##
+customer support[-2]##
+player[+3]##
+player[+2]##
+[t]
+zx[+3][p]##
+size[+1][u]##
+sound quality[+3]##
+lcd[+2]##
+scroll wheel[+2]##
+sound[+2]##
+eax[+2]##
+enviromental audio[-3]##
+signal to noise ratio[+2]##
+software[+2]##
+price[+3]##
+[t]
+software[+2]##
+usb 2.0[+3]##
+earbud[-3]##
+sound[+3]##
+recharger[+1]##
+look[+3],size[+2][u],weight[+2][u]##
+scroll[+1]##
+player[+3][u]##
+use[+3]##
+battery[-1]##
+game[-1]##
+work[-1]##
+use[+3]##
+[t]
+sound quality[+3],size[+2],price[+2]##
+sound[+2]##
+transfer[+2]##
+transfer[+3]##
+storage[+3]##
+transfer[+2]##
+navigation[-2]##
+fm receiver[-2]##
+construction[-2]##
+feel[-1]##
+feel[-1]##
+play[-2]##
+software[-3]##
+rip cd[+2]##
+software[-3][p]##
+instruction[-1]##
+line out jack[-1]##
+line out jack[-1]##
+control[-2]##
+control[-2][u]##
+headphone[-3]##
+earbud[-2]##
+navigation[-3]##
+navigation[-2]##
+navigation[-3][p]##
+control[-1]##
+scroll wheel[-2]##
+case[-1]##
+case[-3]##
+player[+2][p]##
+sound[+2], price[+2], player[-1]##
+[t]
+price[+2]##
+button[+3],interface[+3]##
+click buttons[+3], display[+2]##
+software[-2]##
+instruction[-2]##
+sync[-2]##
+transfer[-2]##
+[t]
+mp3 player[+2]##
+interface[+3]##
+[t]
+product[+2]##
+software[+2]##
+headphone[-1]##
+battery life[+2]##
+navigation[+2]##
+player[+2]##
+product[+2]##
+size[+1][u],weight[+1][u],look[+2],display[+2]##
+product[+2]##
+[t]
+player[+3]##
+software[+2]##
+cd rip[+3]##
+software[+2]##
+control[+2]##
+player[+2],sound[+3]##
+battery[+2]##
+playlist[+2]##
+software[+3],player[+3]##
+[t]
+player[+3][p]##
+navigation[+2],scroll[-2]##
+playlist[-2]##
+sound quality[-2]##
+eax[-2]##
+sound quality[-2]##
+[t]
+product[+3]##
+product[+2]##
+program[-2]##
+[t]
+price[+2][u], player[+2]##
+battery life[+2]##
+id3 tag[-2]##
+transfer[+2]##
+weight[-1]##
+scroll wheel[+1]##
+button[+2]##
+backlight[+2]##
+eax[+2]##
+eax[+3][p]##
+sound quality[+3]##
+song speed[+3]##
+earbud[-3]##
+case[-2]##
+case[-2]##
+storage[+2][u]##
+[t]
+player hardware[+2]##
+sound[+3],size[-1][u]##
+software[-2]##
+bookmark[-2]##
+bookmakr[-2]##
+bookmark[-2]##
+playlist[-3]##
+[t]
+price[+2][u]##
+nomad[+3]##
+weight[-1][u],battery life[+1]##
+storage capacity[+2]##
+control[-1]##
+load[-1][u]##
+tag[-1],software[-1]##
+tag[-2]##
+software[-2]##
+playlist[-2]##
+product[+3][p]##
+[t]
+[t]
+software[+2]##
+sync[+1]##
+shuttle[+3]##
+sync[+1]##
+player[+2]##
+software[+1]##
+cd burner[-2]##
+creative[+2]##
+scroll[+1]##
+remove[+1]##
+delete[+1]##
+zen[+3][p]##
+[t]
+this thing[+3][p]##
+control[-2],look[-2]##
+[t]
+software[+3]##
+headphone[-3]##
+the unit[+2]##
+unit[+2]##
+[t]
+size[+1]##
+case[+2]##
+cover[-1]##
+software[+3][u]##
+price[+2]##
+software[+2]##
+scroll[-1]##
+size[-1][u]##
+player[+3][p]##
+size[-1]##
+[t]
+screen[+3],equilizer[+2]##
+size[-1][u],weight[+1],software[-1]##
+case[+1]##
+price[+2],sound[+2]##
+[t]
+weight[-2][u],size[-2][u]##
+playlist[-2]##
+battery life[-2]##
+software[-3]##
+[t]
+price[+2],capacity[+2]##
+design[+2],interface[+1]##
+battery[+1]##
+case[-3]##
+scroll[-2]##
+eax[-2]##
+volume[-2]##
+software[-3]##
+transfer[-2]##
+recognition[-1]##
+change[-2]##
+software[-1]##
+player[+2],software[-2], rip[-2], transfer[-2]##
+[t]
+size[+1][u]##
+cd rip[+2]##
+transfter[+2]##
+software[-2]##
+sound[+3]##
+eax[+2]##
+navigation[-1]##
+player[+2]##
+[t]
+this[+2][p]##
+use[+2]##
+memory[+2]##
+battery[+2],sound[+3]##
+software[-2],case[-2]##
+rip[+2], quality[+2]##
+player[+2]##
+[t]
+sound quality[+2]##
+[t]
+zen xtra[+2]##
+battery[+2]##
+battery[+2]##
+software[+3]##
+playlist[+1],cd rip[+1]##
+transfer[+3]##
+sound[+2],volume[+2]##
+earbud[+2]##
+earbud[+1][p]##
+equalizer[+2]##
+clip[-1]##
+case[-2]##
+[t]
+player[-3],software[-2]##
+storage[+1][u]##
+stoppage[+1]##
+software[-1]##
+mediasource[-2]##
+eax[-2]##
+eax[-2]##
+mediasource[-3]##
+folder structure[-2]##
+storage[-2]##
+stop button[-2]##
+manual[-2]##
+usb recharge[-1]##
+mediasource[-2]##
+notmad[+2]##
+software[+2]##
+[t]
+player[+3][p]##
+memory[+2][u]##
+sound quality[+3]##
+navigation[+2]##
+operate[+2][u]##
+software[-1]##
+napster[+2]##
+name[-2]##
+[t]
+player[-3][p]##
+storage[+3][u]##
+musicmatch software[+2]##
+screen[+2]##
+sound quality[+2]##
+software[-2]##
+battery top[-2]##
+top[-2]##
+cover[-2]##
+flywheel[-2]##
+construction[-2][p]##
+[t]
+zen xtra[+2]##
+player[+2],sound quality[+2]##
+navigation[+2],sync[+2]##
+software[+2]##
+player[+3]##
+[t]
+construction[-3]##
+construction[-3]##
+[t]
+price[+1]##
+headphone jack[-2]##
+construction[-3]##
+installation[-3]##
+software[-2][p]##
+online help[-2]##
+player[-3][p]##
+installation[-3][u]##
+things[-3][p]##
+notmad software[+2]##
+nomad[-3]##
+[t]
+creative product[-3]##
+thing[-2]##
+[t]
+sound[+2],power output[+2]##
+volume[+2]##
+player[+2]##
+user interface[+2],navigation[+2]##
+nomad explorer[+2]##
+nomad explorer[+2]##
+usb 2.0[+2]##
+battery[+2]##
+battery life[+2]##
+look[+2],build[+2]##
+player[+2][p]##
+mediasource[+1]##
+id3 tag[+1]##
+cd rip[+2]##
+sync[+3]##
+wake up[+1]##
+play mode[+2]##
+pause[+2]##
+storage[+2]##
+plug and play[-1]##
+id3[-1]##
+folder[-2]##
+fm[-1],voice recording[-1]##
+accessory[-1]##
+case[-2]##
+flip switch[+1]##
+sound[+2],interface[+2],battery[+2],software[+2], wake up[+2],play mode[+2]##
+plug and play[-2],id3[-2],fm[-1],recording[-1]##
+storage[+3][u]##
+wake up[+2]##
+[t]
+headphone jack[-2]##
+creative[-2][p]##
+[t]
+shuffle[+2]##
+battery[+2]##
+cover[-3]##
+weight[-2][u]##
+headphone[-3]##
+software[-3]##
+feature[-2]##
+[t]
+headphone jack[-2]##
+size[-2][u],weight[-2][u],wheel[-3]##
+software[-3]##
+player[-3]##
+player[-3]##
+[t]
+product[+3], sound[+3], use[+2]##
+durability[-3]##
+hard drive[-3]##
+player[-2][u]##
+[t]
+player[+3]##
+software[+3]##
+sound quality[+3]##
+sound[+3][u]##
+menu[+2]##
+battery[+2]##
+player[+2]##
+usb 2.0[+3]##
+folder[-2]##
+folder[-2]##
+id3 tag[-2]##
+nomad explorer[-1]##
+nomad explorer[-1]##
+[t]
+player[+2][u]##
+eax[-2]##
+menue[-3],control[-3]##
+scroll[-2]##
+button[-2]##
+case[-3]##
+[t]
+price[+2]##
+navigation[+2]##
+battery life[-3]##
+battery[-2]##
+lock up[-2]##
+construction[-2]##
+case[-2]##
+storage[+3],navigation[+2],playlist[+2],battery[+2]##
+battery life[-2],manual[-2],lock up[-2],replacement battery[-2]##
+[t]
+[t]
+construction[-2],support[-2],scroll wheel[-2],headphone jack[-2]##
+build[-2]##
+support[-3]##
+scroll wheel[-2]##
+software[-3]##
+headphone jack[-2]##
+folder[-2]##
+sound quality[+2]##
+[t]
+price[+1][u]##
+quality[-2]##
+sound quality[+2],battery life[+2],price[+2]##
+player[-3][p]##
+headphone jack[-2]##
+[t]
+player[+2]##
+battery[+2]##
+value[+2]##
+appearance[+1]##
+size[+1]##
+use[+1]##
+mediasource[-2]##
+software[-2]##
+size[+1],value[+1],design[+1],software[-2]##
+[t]
+display[+3]##
+storage[+3]##
+sound[+2]##
+eax[+2]##
+software[+1]##
+software[+3]##
+battery[+2]##
+player[+2]##
+manage[+2]##
+interface[+2]##
+alarm[+1]##
+clock[+1]##
+firmware[+1]##
+music[+3]##
+battery life[-3]##
+panel[-2]##
+transfer[-1]##
+player[-1]##
+lock up[-2][u]##
+[t]
+price[+2]##
+storage[+2]##
+software[+2]##
+sound[+2],earbud[-2]##
+sound setting[+1]##
+accessing file[+1]##
+battery[+3]##
+battery[+3]##
+value[+2],use[+2]##
+color[+1]##
+[t]
+player[+2][p]##
+price[+2]##
+sound quality[+2],volume[+2]##
+earphone[-3]##
+interface[+2]##
+playlist[+2]##
+software[-3]##
+cover[-2]##
+[t]
+player[+3]##
+sound[+2],battery life[+3],battery[+2],storage[+1],screen[+2], firmware[+1],price[+2]##
+warranty[-2],freeze up[-1],navigation wheel[-2]##
+[t]
+player[+2]##
+price[+2]##
+size[+3],design[+3]##
+build[+2]##
+control[+2]##
+scroll wheel[+2]##
+screen[+2]##
+pop-up face[-2]##
+sound[+3]##
+interface[+2]##
+id3 tag[+2]##
+playlist[+1]##
+balance[-1]##
+mediasource[+2]##
+mediasource[+2][p]##
+id3 tag[+2]##
+software[+2]##
+player[+3]##
+equipment[+3]##
+[t]
+player[-3]##
+player[-2]##
+player[-3]##
+[t]
+product[-3]##
+player[-3]##
+software[-2]##
+[t]
+player[+3]##
+sound[+3],battery life[-1]##
+hard drive[-3]##
+break[+3]##
+[t]
+player[-3][u]##
+freeze[-2]##
+[t]
+sound quality[+2]##
+control[-2],software[-2]##
+storage[+2][u]##
+headphone jack[-2]##
+design[-3][p]##
+headphone jack[-2]##
+front cover[-2]##
+headphone jack[-2]##
+[t]
+lock up[-2]##
+[t]
+hard drive[-2]##

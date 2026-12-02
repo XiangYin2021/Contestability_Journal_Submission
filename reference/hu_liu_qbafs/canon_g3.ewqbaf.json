@@ -1,0 +1,506 @@
+{
+  "product": "Canon G3",
+  "source_file": "Canon G3.txt",
+  "number_of_reviews": 45,
+  "topic_argument": "topic",
+  "construction": {
+    "structure": "flat single-topic EW-QBAF",
+    "topic_base_score": 0.5,
+    "feature_base_score": "number of reviews mentioning the feature / number of product reviews",
+    "relation_type": "sign of the mean annotated sentiment",
+    "edge_weight": "absolute mean annotated sentiment / 3",
+    "feature_merging": "none",
+    "minimum_review_count": 2,
+    "excluded_features": "audited in the feature CSV but omitted"
+  },
+  "arguments": [
+    {
+      "id": "topic",
+      "label": "Canon G3",
+      "role": "topic",
+      "base_score": 0.5
+    },
+    {
+      "id": "a001",
+      "label": "camera",
+      "role": "feature",
+      "base_score": 0.7777777777777778,
+      "review_count": 35,
+      "mention_count": 56
+    },
+    {
+      "id": "a002",
+      "label": "picture",
+      "role": "feature",
+      "base_score": 0.28888888888888886,
+      "review_count": 13,
+      "mention_count": 15
+    },
+    {
+      "id": "a003",
+      "label": "viewfinder",
+      "role": "feature",
+      "base_score": 0.24444444444444444,
+      "review_count": 11,
+      "mention_count": 12
+    },
+    {
+      "id": "a004",
+      "label": "use",
+      "role": "feature",
+      "base_score": 0.17777777777777778,
+      "review_count": 8,
+      "mention_count": 11
+    },
+    {
+      "id": "a005",
+      "label": "photo",
+      "role": "feature",
+      "base_score": 0.15555555555555556,
+      "review_count": 7,
+      "mention_count": 8
+    },
+    {
+      "id": "a006",
+      "label": "feature",
+      "role": "feature",
+      "base_score": 0.15555555555555556,
+      "review_count": 7,
+      "mention_count": 7
+    },
+    {
+      "id": "a007",
+      "label": "picture quality",
+      "role": "feature",
+      "base_score": 0.13333333333333333,
+      "review_count": 6,
+      "mention_count": 9
+    },
+    {
+      "id": "a008",
+      "label": "control",
+      "role": "feature",
+      "base_score": 0.1111111111111111,
+      "review_count": 5,
+      "mention_count": 8
+    },
+    {
+      "id": "a009",
+      "label": "auto mode",
+      "role": "feature",
+      "base_score": 0.1111111111111111,
+      "review_count": 5,
+      "mention_count": 5
+    },
+    {
+      "id": "a010",
+      "label": "battery",
+      "role": "feature",
+      "base_score": 0.1111111111111111,
+      "review_count": 5,
+      "mention_count": 5
+    },
+    {
+      "id": "a011",
+      "label": "g3",
+      "role": "feature",
+      "base_score": 0.08888888888888889,
+      "review_count": 4,
+      "mention_count": 6
+    },
+    {
+      "id": "a012",
+      "label": "battery life",
+      "role": "feature",
+      "base_score": 0.08888888888888889,
+      "review_count": 4,
+      "mention_count": 4
+    },
+    {
+      "id": "a013",
+      "label": "design",
+      "role": "feature",
+      "base_score": 0.08888888888888889,
+      "review_count": 4,
+      "mention_count": 4
+    },
+    {
+      "id": "a014",
+      "label": "optical zoom",
+      "role": "feature",
+      "base_score": 0.08888888888888889,
+      "review_count": 4,
+      "mention_count": 4
+    },
+    {
+      "id": "a015",
+      "label": "photo quality",
+      "role": "feature",
+      "base_score": 0.08888888888888889,
+      "review_count": 4,
+      "mention_count": 4
+    },
+    {
+      "id": "a016",
+      "label": "feel",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 4
+    },
+    {
+      "id": "a017",
+      "label": "auto setting",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "a018",
+      "label": "lcd",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "a019",
+      "label": "lens",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "a020",
+      "label": "menu",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "a021",
+      "label": "weight",
+      "role": "feature",
+      "base_score": 0.06666666666666667,
+      "review_count": 3,
+      "mention_count": 3
+    },
+    {
+      "id": "a022",
+      "label": "flash",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 4
+    },
+    {
+      "id": "a023",
+      "label": "focus",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 3
+    },
+    {
+      "id": "a024",
+      "label": "body",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a025",
+      "label": "color",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a026",
+      "label": "function",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a027",
+      "label": "lens cap",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a028",
+      "label": "look",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a029",
+      "label": "manual",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a030",
+      "label": "manual mode",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a031",
+      "label": "size",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    },
+    {
+      "id": "a032",
+      "label": "zoom",
+      "role": "feature",
+      "base_score": 0.044444444444444446,
+      "review_count": 2,
+      "mention_count": 2
+    }
+  ],
+  "relations": [
+    {
+      "source": "a001",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.7619047619047619,
+      "mean_sentiment": 2.2857142857142856
+    },
+    {
+      "source": "a002",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5333333333333333,
+      "mean_sentiment": 1.6
+    },
+    {
+      "source": "a003",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.47222222222222227,
+      "mean_sentiment": -1.4166666666666667
+    },
+    {
+      "source": "a004",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5454545454545455,
+      "mean_sentiment": 1.6363636363636365
+    },
+    {
+      "source": "a005",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.9583333333333334,
+      "mean_sentiment": 2.875
+    },
+    {
+      "source": "a006",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5714285714285714,
+      "mean_sentiment": 1.7142857142857142
+    },
+    {
+      "source": "a007",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.7037037037037037,
+      "mean_sentiment": 2.111111111111111
+    },
+    {
+      "source": "a008",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.625,
+      "mean_sentiment": 1.875
+    },
+    {
+      "source": "a009",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.6,
+      "mean_sentiment": 1.8
+    },
+    {
+      "source": "a010",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.6,
+      "mean_sentiment": 1.8
+    },
+    {
+      "source": "a011",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5555555555555556,
+      "mean_sentiment": 1.6666666666666667
+    },
+    {
+      "source": "a012",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5833333333333334,
+      "mean_sentiment": 1.75
+    },
+    {
+      "source": "a013",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.16666666666666666,
+      "mean_sentiment": -0.5
+    },
+    {
+      "source": "a014",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5833333333333334,
+      "mean_sentiment": 1.75
+    },
+    {
+      "source": "a015",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.8333333333333334,
+      "mean_sentiment": 2.5
+    },
+    {
+      "source": "a016",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5833333333333334,
+      "mean_sentiment": 1.75
+    },
+    {
+      "source": "a017",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.6666666666666666,
+      "mean_sentiment": 2.0
+    },
+    {
+      "source": "a018",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.6666666666666666,
+      "mean_sentiment": 2.0
+    },
+    {
+      "source": "a019",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.3333333333333333,
+      "mean_sentiment": 1.0
+    },
+    {
+      "source": "a020",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5555555555555556,
+      "mean_sentiment": 1.6666666666666667
+    },
+    {
+      "source": "a021",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.1111111111111111,
+      "mean_sentiment": -0.3333333333333333
+    },
+    {
+      "source": "a022",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.25,
+      "mean_sentiment": -0.75
+    },
+    {
+      "source": "a023",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.2222222222222222,
+      "mean_sentiment": 0.6666666666666666
+    },
+    {
+      "source": "a024",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.6666666666666666,
+      "mean_sentiment": -2.0
+    },
+    {
+      "source": "a025",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.8333333333333334,
+      "mean_sentiment": 2.5
+    },
+    {
+      "source": "a026",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5,
+      "mean_sentiment": 1.5
+    },
+    {
+      "source": "a027",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.5,
+      "mean_sentiment": -1.5
+    },
+    {
+      "source": "a028",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.16666666666666666,
+      "mean_sentiment": 0.5
+    },
+    {
+      "source": "a029",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5,
+      "mean_sentiment": 1.5
+    },
+    {
+      "source": "a030",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.6666666666666666,
+      "mean_sentiment": 2.0
+    },
+    {
+      "source": "a031",
+      "target": "topic",
+      "type": "attack",
+      "weight": 0.5,
+      "mean_sentiment": -1.5
+    },
+    {
+      "source": "a032",
+      "target": "topic",
+      "type": "support",
+      "weight": 0.5,
+      "mean_sentiment": 1.5
+    }
+  ]
+}
